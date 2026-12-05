@@ -171,37 +171,6 @@ A technology concept focused on improving classroom accessibility using sign-lan
 
 ---
 
-# 🧠 Currently Exploring
-
-```text
-Generative AI       ███████████████░░░  80%
-LLMs                █████████████░░░░░  70%
-MERN Stack          ███████████████░░░  80%
-DSA                 ███████████░░░░░░░  60%
-AI APIs             ██████████████░░░░  75%
-SAP BTP             ████████░░░░░░░░░░  40%
-```
-
-> These aren't scientific measurements. Sadly, there is no API for "how much of JavaScript have I actually understood?"
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=jmkanishk&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jmkanishk&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-
----
-
-# 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jmkanishk&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 # 🎯 2026 Goals
 
